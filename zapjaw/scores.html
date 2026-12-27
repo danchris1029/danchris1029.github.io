@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>High Scores - Zapjaw Arcade</title>
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" href="img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/zapjaw.css">
+</head>
+<body>
+<div class="site">
+<header>
+<div style="background:#ff6600;border-bottom:2px solid #000;padding:8px 10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px">
+<a href="index.html" style="display:block;line-height:0"><img src="img/zapjaw-wordmark-300.png" srcset="img/zapjaw-wordmark-300.png 1x, img/zapjaw-wordmark-600.png 2x" width="189" height="80" alt="Zapjaw Arcade"></a>
+<div style="flex:1;min-width:180px;font-size:11px;color:#000"><b>Free online games!</b> No downloads, just play.<br>Brought to you by <b style="color:#fff;background:#000;padding:0 3px">ZAPJAW SOUR GUM</b></div>
+<div style="font-size:10px;color:#000;text-align:right">15 games online<br>Updated Dec 27<div style="margin-top:3px"><span class="pwr" title="These games run on the Popcade engine"><span class="a">POWERED BY</span><span class="b">POPCADE</span></span></div></div>
+</div>
+</header>
+<nav><ul><li><a href="index.html">Home</a></li><li><a href="games.html">All Games</a></li><li><a href="play.html">Play</a></li><li><a href="scores.html" aria-current="page">High Scores</a></li><li><a href="story.html">The Zapjaw Story</a></li><li><a href="news.html">News</a></li><li><a href="shoutbox.html">Shoutbox</a></li><li><a href="links.html">Links</a></li></ul></nav>
+<div class="ticker"><span><b>NEW!!</b> Zapjaw Arcade is now a full website: 15 free games, high scores, a shoutbox and the Zapjaw Story! &nbsp;*&nbsp; Ten games now run on the Popcade engine &nbsp;*&nbsp; Read how Zap got his spark on the Story page &nbsp;*&nbsp; Tell your friends about Zapjaw Arcade!</span></div>
+<div class="cols">
+<div class="l">
+<div class="bx"><h2>Categories</h2><div class="in"><ul class="cat"><li class="ic"><img src="img/icons/cat-action-48.png" alt="" width="12" height="16"><a href="games.html#action">Action (5)</a></li><li class="ic"><img src="img/icons/cat-sports-48.png" alt="" width="12" height="16"><a href="games.html#sports">Sports (3)</a></li><li class="ic"><img src="img/icons/cat-shooter-48.png" alt="" width="12" height="16"><a href="games.html#shooter">Shooter (3)</a></li><li class="ic"><img src="img/icons/cat-skill-48.png" alt="" width="12" height="16"><a href="games.html#skill">Skill (2)</a></li><li class="ic"><img src="img/icons/cat-pinball-48.png" alt="" width="12" height="16"><a href="games.html#pinball">Pinball (1)</a></li><li class="ic"><img src="img/icons/cat-puzzle-48.png" alt="" width="12" height="16"><a href="games.html#puzzle">Puzzle (1)</a></li><li class="ic"><img src="img/icons/cat-all-48.png" alt="" width="12" height="16"><a href="games.html">All games (15)</a></li></ul></div></div>
+<div class="bx"><h2 class="p">Zapjaw Club</h2><div class="in"><div style="text-align:center;margin-bottom:4px">Your rank:<br><span class="rank" id="rank">Newbie</span></div><div style="font-size:9px;color:var(--muted)">Play more games to rank up. Ranks are saved on this computer.</div></div></div>
+<div class="bx"><h2 class="o">Link to us!</h2><div class="in" style="text-align:center"><a href="links.html"><img src="img/button-88x31-zap.png" width="88" height="31" alt="Zapjaw Arcade"></a></div></div>
+<div class="bx"><h2 class="g">Your Visits</h2><div class="in" style="text-align:center"><div class="counter" id="counter"><span>0</span><span>0</span><span>0</span><span>0</span><span>1</span></div><div style="font-size:9px;color:var(--muted);margin-top:3px">times on this computer</div></div></div>
+<div style="text-align:center;font-size:9px;color:var(--muted)">Best viewed at 800x600<br>with any browser</div>
+</div>
+<div class="c">
+<div class="crumbs"><a href="index.html">Zapjaw Arcade</a> &raquo; High Scores</div>
+<section class="bx online" id="onlineBox"><h2 class="o">Online High Scores</h2><div class="in">
+<p id="onlineNote" class="big">The online table works on the Claude version of this site.</p>
+<div class="row"><label for="lbGame"><b>Game:</b></label> <select id="lbGame"></select></div>
+<table class="hs"><thead><tr><th>#</th><th>Player</th><th>Score</th></tr></thead><tbody id="leaderboard"><tr><td>-</td><td>Loading...</td><td></td></tr></tbody></table>
+</div></section>
+<section class="bx online"><h2 class="p">Zapjaw Legends</h2><div class="in"><p style="font-size:10px;color:var(--muted);margin:0 0 4px">Players with the most points across all 15 games.</p>
+<table class="hs"><thead><tr><th>#</th><th>Player</th><th>Games</th><th>Total</th></tr></thead><tbody id="legends"><tr><td>-</td><td>Loading...</td><td></td><td></td></tr></tbody></table></div></section>
+<section class="bx online"><h2 class="g">My Player Profile</h2><div class="in big"><p id="profile">Your profile shows here once the online table loads.</p>
+<div class="row"><label for="nick"><b>Arcade nickname:</b></label> <input id="nick" type="text" maxlength="16" autocomplete="off" placeholder="up to 16 letters"> <button class="btn98" id="nickBtn" type="button">Save</button></div>
+<p style="font-size:10px;color:var(--muted)">Players are shown by nickname and Claude name. Letters, numbers, spaces, dots and dashes only.</p></div></section>
+<section class="bx"><h2 class="g">My Scores on This Computer</h2><div class="in">
+<p class="big">Your best score in every game, saved in this browser. Your rank: <span class="rank" id="rank">Newbie</span></p>
+<table class="hs"><thead><tr><th>#</th><th>Game</th><th>Your best</th></tr></thead><tbody id="scoretable"></tbody></table>
+<p id="scoresum" class="big" style="margin-top:6px"></p>
+<p><button class="btn98" id="clearScores" type="button">Erase my scores</button></p>
+<p style="font-size:10px;color:var(--muted)">Ranks: Newbie, Gum Chewer (3 games played), Sour Slugger (6), Candy Champ (10), Zapjaw Legend (all 15). Want to brag? Post your best in the <a href="shoutbox.html">Shoutbox</a>.</p>
+</div></section>
+</div>
+<div class="r">
+<section class="bx"><h2 class="p">Shoutbox</h2><div class="in">
+<ul id="shouts" data-max="12"><li class="sys">Shouts load on the Claude version of this site.</li></ul>
+<div class="shoutin"><input id="shoutText" type="text" maxlength="140" placeholder="Type a shout..." autocomplete="off" aria-label="Your shout"><button id="shoutBtn" type="button">Shout!</button></div>
+<p id="shoutNote" class="snote">140 letters max. One shout every 30 seconds. No links.</p>
+<div style="font-size:10px;margin-top:4px"><a href="shoutbox.html">See all shouts &raquo;</a></div>
+</div></section>
+<section class="bx"><h2 class="g">My Top Scores</h2><div class="in"><ul id="scores" data-max="6"></ul><div style="font-size:10px;margin-top:4px"><a href="scores.html">All high scores &raquo;</a></div></div></section>
+<div class="adlabel">ADVERTISEMENT</div>
+<div class="ad"><div class="pk">ZAPJAW</div><b>NEW! Thunder Lime</b>So sour it rattles your teeth!</div>
+</div>
+</div>
+<footer><div style="margin-bottom:4px"><span class="pwr" title="These games run on the Popcade engine"><span class="a">POWERED BY</span><span class="b">POPCADE</span></span></div><a href="index.html">Home</a> | <a href="games.html">Games</a> | <a href="scores.html">High Scores</a> | <a href="story.html">Story</a> | <a href="news.html">News</a> | <a href="shoutbox.html">Shoutbox</a> | <a href="links.html">Links</a><br>Zapjaw Arcade, made in the style of 2003. Zapjaw Sour Gum is a made-up brand. Ten games run on the Popcade engine.</footer>
+</div>
+<script src="js/site.js"></script>
+</body>
+</html>
